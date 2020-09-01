@@ -1,1 +1,1 @@
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/ui.png" width="300">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/ui.png" width="800">
