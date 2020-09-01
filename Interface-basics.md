@@ -8,7 +8,12 @@ The middle window is an instance of [BigDataViewer](https://imagej.net/BigDataVi
 The right window is an instance of ImageJ's [3DViewer](https://imagej.net/3D_Viewer) showing a downsampled 3D view of your image.
 
 ### Crosshair panel
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/crosshairPanel.png" width="500">
-The left window has different panels for different tasks. In general, they are arranged in the order you will use them - from top to bottom.
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/crosshairPanel.png" width="500">  
 
-e.g. The top panel
+The left window has different panels for different tasks. In general, they are arranged in the order you will use them - from top to bottom.
+e.g. The top panel allows you to control the appearance of your image in the 3D view.
+
+**C = colour** : allows you to change the display colour.
+** T = transparency** : allows you to change the transparency - lower values = more opaque.
+** V = visiblity** : makes image visible / invisible 
+
