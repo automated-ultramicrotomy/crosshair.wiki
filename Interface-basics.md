@@ -4,4 +4,4 @@ The plugin will display 3 windows, once it is open.
 
 The left window contains all the controls for the plugin.   
 The middle window is an instance of [BigDataViewer](https://imagej.net/BigDataViewer) showing 2D slices through your image.  
-The right window is an instance of ImageJ's [3DViewer] (https://imagej.net/3D_Viewer) showing a downsampled 3D view of your image.
+The right window is an instance of ImageJ's [3DViewer](https://imagej.net/3D_Viewer) showing a downsampled 3D view of your image.
