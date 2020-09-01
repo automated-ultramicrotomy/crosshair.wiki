@@ -10,4 +10,4 @@ To place it, click **TRACK** in the Planes panel:
 
 This will create the target plane at your current position in the BigDataViewer window. This plane will be shown in green in the 3D viewer also:
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/targetPlane.png" width="600">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/targetPlane.png" width="1000">
