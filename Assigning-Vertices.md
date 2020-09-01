@@ -23,4 +23,4 @@ Text will show you your assignments in the 2D view and 3D view. In the 3D view t
 
 A finished assignment will look like below:
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/vertexNames.png" width="600">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/vertexNames.png" width="1000">
