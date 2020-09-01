@@ -8,7 +8,7 @@ Make sure your open image has the scale properly set! To set this, go to Image >
 
 #![image_properties](https://github.com/K-Meech/crosshair/blob/master/images/image_properties.png)
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/image_properties.png" width="48">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/image_properties.png" width="100">
 
 ## 
 
