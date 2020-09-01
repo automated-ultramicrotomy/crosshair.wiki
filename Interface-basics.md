@@ -13,7 +13,7 @@ The right window is an instance of ImageJ's [3DViewer](https://imagej.net/3D_Vie
 The left window has different panels for different tasks. In general, they are arranged in the order you will use them - from top to bottom.
 e.g. The top panel allows you to control the appearance of your image in the 3D view.
 
-**C = colour** : allows you to change the display colour.
-** T = transparency** : allows you to change the transparency - lower values = more opaque.
-** V = visiblity** : makes image visible / invisible 
+**C = colour** : allows you to change the display colour.  
+**T = transparency** : allows you to change the transparency - lower values = more opaque.  
+**V = visiblity** : makes image visible / invisible 
 
