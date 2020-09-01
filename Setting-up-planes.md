@@ -27,7 +27,7 @@ To position the block plane, we recommend placing points on the block surface, a
 To do this:
 1. find a view in the BigDataViewer that provides a cross-section through the block surface.
 2. right click in the BigDataViewer window and select 'Toggle Point Mode'.
-3. left click on the surface of the block to create a point.
+3. left click on the surface of the block to create a point. If you add a point by accident, just left click it again to remove it.
 4. place points at many locations on the surface - try to be as accurate as possible!
 5. right click in the BigDataViewer window and select 'Toggle Point Mode'.
 6. right click in the BigDataViewer window and select 'Fit To Points'.
@@ -35,3 +35,13 @@ To do this:
 As you add points, you should see them also appear as spheres in the 3D view:
 
 <img src="https://github.com/K-Meech/crosshair/blob/master/images/fitToPoints.png" width="1000">
+
+Once you 'Fit To Points' you should see a blue plane appear in the 3D view. Check this aligns well to your block surface.
+
+### GOTO planes
+
+To move between planes in the 2D view, click 'GO TO'.
+
+### Plane appearance
+
+Plane colour **C**, transparency **T** and visiblity **V** can be changed with the corresponding buttons. 
