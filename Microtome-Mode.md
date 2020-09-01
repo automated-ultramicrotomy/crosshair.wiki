@@ -26,6 +26,12 @@ Each solution (i.e. the combination of angles and distances to reach your target
 
 <img src="https://github.com/K-Meech/crosshair/blob/master/images/solution.png" width="1000">
 
-The current settings are listed in the 'Current Settings' panel. The 'First Touch' is the first vertex that will be touched, given your current selected solution. The 'Distance to cut' is the distance you must cut to reach your target, given your current selected solution. The units here, are the same as used to define the pixel size of your image (e.g. if you set your pixel size to 0.5x0.5x0.5 micron, then the distance will be in microns).
+The current settings are listed in the 'Current Settings' panel. These are:
+* Knife - the current knife angle (degrees)
+* Tilt - the current tilt angle of the arc (degrees)
+* Rotation - the current rotation angle of the holder (degrees)
+* Knife-Target Angle - the current angle between the knife and the target plane (degrees)
+* First Touch - the first vertex that will be touched, given the current solution
+* Distance to cut - the distance to cut to reach your target, given the current solution. **Note** - the units here, are the same as used to define the pixel size of your image (e.g. if you set your pixel size to 0.5x0.5x0.5 micron, then the distance will be in microns).
 
 **Note** - due to the constraints of microtome movement, not every angle will have a valid solution. A valid solution will cause the target plane to turn red, and will show a 'First Touch' and 'Distance to cut' in the Current Settings panel. Invalid solutions will have a green target plane, with no listed 'First Touch' or 'Distance to cut'. If there are no solutions at any rotation angle, you will have to revise your target plane! Some targets are not possible given the constraints of the microtome e.g. a target plane at 90 degrees to the block face will always be impossible to target. 
