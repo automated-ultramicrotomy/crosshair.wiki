@@ -15,6 +15,7 @@ This will create a basic 3D model of a microtome in the 3D view, showing the kni
 
 <img src="https://github.com/K-Meech/crosshair/blob/master/images/microtome.png" width="600">
 
+
 This virtual microtome can be controlled with the sliders in the microtome controls panel. 
 
 <img src="https://github.com/K-Meech/crosshair/blob/master/images/microtomeControls.png" width="600">
