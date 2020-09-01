@@ -9,4 +9,4 @@ Once our planes our set, we have to mark the **vertices** of our block face. The
 
 The vertices should now be marked by blue points:
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/vertexMode.png" width="300">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/vertexMode.png" width="1000">
