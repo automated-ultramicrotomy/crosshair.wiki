@@ -2,7 +2,7 @@
 
 Select **Enter Cutting Mode** to display the controls:
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/cuttingControls.png" width="600">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/cuttingControls.png" width="550">
 
 The slider reflects the cutting depth, so a depth of 0 means you are just touching the block face. **Note** - the units here, are the same as used to define the pixel size of your image (e.g. if you set your pixel size to 0.5x0.5x0.5 micron, then the distance will be in microns).
 
