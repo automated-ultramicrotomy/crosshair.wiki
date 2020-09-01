@@ -17,14 +17,14 @@ This will create a basic 3D model of a microtome in the 3D view, showing the kni
 
 This virtual microtome can be controlled with the sliders in the microtome controls panel.   
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/microtomeControls.png" width="600">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/microtomeControls.png" width="500">
 
 ### Solutions
 
 The final slider of this panel is the most important - **Solution Rotation**. 
 Each solution (i.e. the combination of angles and distances to reach your target) is tied to a specific rotation angle. There are many possible solutions! Move the slider to view the different options. 
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/solution.png" width="600">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/solution.png" width="1000">
 
 The current settings are listed in the 'Current Settings' panel. The 'First Touch' is the first vertex that will be touched, given your current selected solution. The 'Distance to cut' is the distance you must cut to reach your target, given your current selected solution. The units here, are the same as used to define the pixel size of your image (e.g. if you set your pixel size to 0.5x0.5x0.5 micron, then the distance will be in microns).
 
