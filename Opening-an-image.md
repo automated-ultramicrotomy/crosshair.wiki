@@ -6,7 +6,7 @@ To use it, just open an image in imageJ (as you usually would). Then click the c
 
 Make sure your open image has the scale properly set! To set this, go to Image > Properties in the imageJ menu & enter the pixel width, height and depth (and their units). This will be the unit used in all calculated distances.
 
-![image](https://github.com/K-Meech/crosshair/blob/master/images/image_properties.png)
+![image_properties](https://github.com/K-Meech/crosshair/blob/master/images/image_properties.png)
 
 
 ## 
