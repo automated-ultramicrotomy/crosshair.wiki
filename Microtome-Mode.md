@@ -6,4 +6,4 @@ Now, you will align to your block face, ensuring the bottom edge of your block i
 
 Make a note of the knife angle and the tilt angle of the arc. These must be entered into the **Microtome Setup** panel:
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/microtomeSetup.png" width="300">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/microtomeSetup.png" width="600">
