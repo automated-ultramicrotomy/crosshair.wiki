@@ -17,4 +17,4 @@ For the calculation to work properly, you must now decide on the orientation you
 
 To tell the software your chosen orientation, you must assign the vertices as either: **Top Left**, **Top Right**, **Bottom Left** or **Bottom Right**. Do this by clicking on a vertex (it should highlight in red), and then clicking the corresponding button in the 'Assign Vertex' panel:
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/assignVertex.png" width="1000">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/assignVertex.png" width="600">
