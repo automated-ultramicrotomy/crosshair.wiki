@@ -11,6 +11,8 @@ Make sure your open image has the scale properly set! To set this, go to Image >
 ## Target Bdv File
 This command allows you to open an image stored in the [bigdataviewer format](https://imagej.net/BigDataViewer). This is ideal for very large datasets (especially those that don't fit in memory). Just click the command under Plugins > Crosshair > Target Bdv File, and navigate to a .xml file on your computer.
 
+Make sure the scale is set properly in your xml file (voxel size and units). This will be used as the basis for all calculated distances.
+
 If you would like to save your datasets in this format, you can do so via BigDataViewer. Just open your image in imageJ, and select Plugins > BigDataViewer > Export Current Image as XML/HDF5. There is also a python package for exporting to this format: [https://github.com/constantinpape/pybdv](https://github.com/constantinpape/pybdv)
 
 
