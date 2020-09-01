@@ -8,7 +8,8 @@ Make sure your open image has the scale properly set! To set this, go to Image >
 
 <img src="https://github.com/K-Meech/crosshair/blob/master/images/image_properties.png" width="300">
 
-## 
+## Target Bdv File
+This command allows you to open an image stored in the [bigdataviewer format](https://imagej.net/BigDataViewer).
 
 
 
