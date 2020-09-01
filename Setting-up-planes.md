@@ -34,4 +34,4 @@ To do this:
 
 As you add points, you should see them also appear as spheres in the 3D view:
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/fitToPlane.png" width="1000">
+<img src="https://github.com/K-Meech/crosshair/blob/master/images/fitToPoints.png" width="1000">
