@@ -1,4 +1,4 @@
-There are two ways to open an image in Crosshair:
+There are two ways to open an image in Crosshair:  
 **Note** only 8-bit images are currently supported.
 
 ## Target Current Image
