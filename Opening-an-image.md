@@ -1,4 +1,5 @@
 There are two ways to open an image in Crosshair:
+**Note** only 8-bit images are currently supported.
 
 ## Target Current Image
 This command allows you to target an image currently open in imageJ.  
