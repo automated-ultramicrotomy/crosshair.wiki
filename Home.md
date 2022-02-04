@@ -8,3 +8,4 @@ We've made a short step by step guide of how to use the plugin:
 4. [[Microtome mode | https://github.com/K-Meech/crosshair/wiki/Microtome-Mode]]
 5. [[Cutting mode | https://github.com/K-Meech/crosshair/wiki/Cutting-Mode]]
 6. [[Saving and loading | https://github.com/K-Meech/crosshair/wiki/Saving-&-Loading]]
+7. [[Measuring targeting accuracy | https://github.com/K-Meech/crosshair/wiki/Measuring-targeting-accuracy]]
