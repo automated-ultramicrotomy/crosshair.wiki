@@ -1,5 +1,7 @@
 Welcome to the Crosshair user guide!
 
+There is also a step by step video tutorial (demonstrated on the EMBL system, built on a Leica UC7 ultramicrotome) available here: https://www.youtube.com/watch?v=OM712ECthGg&t=3s
+
 We've made a short step by step guide of how to use the plugin:
 1. [[Opening an image | https://github.com/K-Meech/crosshair/wiki/Opening-an-image]]
 2. [[Interface basics | https://github.com/K-Meech/crosshair/wiki/Interface-basics]]
