@@ -1,6 +1,6 @@
 Welcome to the Crosshair user guide!
 
-There is also a step by step video tutorial (demonstrated on the EMBL system, built on a Leica UC7 ultramicrotome) available here: https://www.youtube.com/watch?v=OM712ECthGg&t=3s
+There is also a step by step video tutorial (demonstrated on the EMBL system, built on a Leica UC7 ultramicrotome) available here: https://www.youtube.com/watch?v=OM712ECthGg&t=3s , and more details in our preprint on bioRxiv: https://www.biorxiv.org/content/10.1101/2022.06.02.491151v1
 
 We've made a short step by step guide of how to use the plugin:
 1. [[Targeting workflow overview | https://github.com/automated-ultramicrotomy/crosshair/wiki/Targeting-workflow-overview]]
