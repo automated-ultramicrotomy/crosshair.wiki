@@ -57,7 +57,7 @@ Put a blank block into the ultramicrotome sample holder (i.e. just resin with no
   
 - **For the motorised RMC system**: make a note of the current knife tilt angle (read from the motorised system's display)
   
-- **For a standard (non-motorised ultramicrotome)**: make a note of the current knife tilt angle (read from the knife holder scale). Make sure it has the appropriate sign (positive or negative) [depending on the direction of rotation](#reference-for-positivenegative-directions).
+- **For a standard (non-motorised) ultramicrotome**: make a note of the current knife tilt angle (read from the knife holder scale). Make sure it has the appropriate sign (positive or negative) [depending on the direction of rotation](#reference-for-positivenegative-directions).
 
 #### Setting the knife zero without a blank block
 
@@ -67,7 +67,7 @@ Set the knife tilt to zero by eye (just by looking at the scale on the knife hol
   
 - **For the motorised RMC system**: make a note of the current knife tilt angle (read from the motorised system's display)
   
-- **For a standard (non-motorised ultramicrotome)**: no action needed!
+- **For a standard (non-motorised) ultramicrotome**: no action needed!
 
 ### Align knife and block face
 
@@ -79,7 +79,7 @@ Align the knife and block face, ensuring the bottom edge of the block is also al
   
 - **For the motorised RMC system**: the motors cannot be disabled, and the motors must be used for this alignment. 
   
-- **For a standard (non-motorised ultramicrotome)**: align the knife and block face as you normally would.
+- **For a standard (non-motorised) ultramicrotome**: align the knife and block face as you normally would.
 
 ### Set sample rotation 0
 
@@ -87,7 +87,7 @@ Align the knife and block face, ensuring the bottom edge of the block is also al
   
 - **For the motorised RMC system**: make a note of the current sample rotation angle (read from the motorised system's display)
   
-- **For a standard (non-motorised ultramicrotome)**: no action needed!
+- **For a standard (non-motorised) ultramicrotome**: no action needed!
 
 ### Enter Θ_IK and Θ_IT
 
@@ -95,7 +95,7 @@ Align the knife and block face, ensuring the bottom edge of the block is also al
   
 - **For the motorised RMC system**: Read the current knife and sample tilt angle from the motorised system's display. Adjust each with respect to their recorded 'zero' position (from steps [Set knife tilt 0](#set-knife-tilt-0) and [Set sample tilt 0](#set-sample-tilt-0) above) e.g. if the current angle is 10 degrees, and the zero was 2 degrees - then you would enter 8 degrees into Crosshair.
   
-- **For a standard (non-motorised ultramicrotome)**: Enter the current knife and sample tilt angle into Crosshair (read from the knife holder and arc piece scales respectively). Make sure you use the appropriate sign (positive or negative) depending on the [direction of rotation](#reference-for-positivenegative-directions).  
+- **For a standard (non-motorised) ultramicrotome**: Enter the current knife and sample tilt angle into Crosshair (read from the knife holder and arc piece scales respectively). Make sure you use the appropriate sign (positive or negative) depending on the [direction of rotation](#reference-for-positivenegative-directions).  
 **Note** - if you used a blank block to set the knife zero, then you will have to adjust the current knife angle with respect to the ['zero' value you recorded](#setting-the-knife-zero-with-a-blank-block) e.g. if the current angle is 10 degrees, and the zero was 2 degrees - then you would enter 8 degrees into Crosshair. Again, be careful with the direction of rotation!
 
 For all systems, follow the ['Microtome mode' tutorial](https://github.com/automated-ultramicrotomy/crosshair/wiki/Microtome-Mode) for this step.
@@ -114,7 +114,7 @@ Back the knife away from the block, to ensure there is no risk of hitting it.
   
 - **For the motorised RMC system**: Adjust each solution angle from Crosshair (knife tilt, sample tilt and sample rotation) with respect to their recorded 'zero' position e.g. if the solution angle is 10 degrees, and the zero was 2 degrees - then you would move the ultramicrotome to 12 degrees for that axis.
   
-- **For a standard (non-motorised ultramicrotome)**: Manually set the knife tilt and sample tilt to the angles stated in the solution from Crosshair. [Make sure you rotate in the right direction](#reference-for-positivenegative-directions) depending on whether the values are positive or negative. The final rotation angle (sample rotation) is relative to its current position e.g. if the solution angle is 20 degrees, then rotate the sample holder 20 degrees further from its current position in the right direction.  
+- **For a standard (non-motorised) ultramicrotome**: Manually set the knife tilt and sample tilt to the angles stated in the solution from Crosshair. [Make sure you rotate in the right direction](#reference-for-positivenegative-directions) depending on whether the values are positive or negative. The final rotation angle (sample rotation) is relative to its current position e.g. if the solution angle is 20 degrees, then rotate the sample holder 20 degrees further from its current position in the right direction.  
 **Note** - if you used a blank block to set the knife zero, then you will have to adjust the knife angle relative to your [recorded zero position](#setting-the-knife-zero-with-a-blank-block) e.g. if the solution angle is 10 degrees, and the zero was 2 degrees - then you would move the ultramicrotome's knife to 12 degrees. Again, be careful with the direction of rotation!
 
 ### Approach block surface + cut solution distance
