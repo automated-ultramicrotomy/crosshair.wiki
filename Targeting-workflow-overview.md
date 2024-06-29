@@ -95,7 +95,7 @@ Align the knife and block face, ensuring the bottom edge of the block is also al
   
 - **For the motorised RMC system**: Read the current knife and sample tilt angle from the motorised system's display. Adjust each with respect to their recorded 'zero' position (from steps [Set knife tilt 0](#set-knife-tilt-0) and [Set sample tilt 0](#set-sample-tilt-0) above) e.g. if the current angle is 10 degrees, and the zero was 2 degrees - then you would enter 8 degrees into Crosshair.
   
-- **For a standard (non-motorised ultramicrotome)**: Enter the current knife and sample tilt angle into Crosshair (read from the knife holder and arc piece scales respectively). Make sure you use the appropriate sign (positive or negative) depending on the [direction of rotation](#reference-for-positivenegative-directions).
+- **For a standard (non-motorised ultramicrotome)**: Enter the current knife and sample tilt angle into Crosshair (read from the knife holder and arc piece scales respectively). Make sure you use the appropriate sign (positive or negative) depending on the [direction of rotation](#reference-for-positivenegative-directions).  
 **Note** - if you used a blank block to set the knife zero, then you will have to adjust the current knife angle with respect to the ['zero' value you recorded](#setting-the-knife-zero-with-a-blank-block) e.g. if the current angle is 10 degrees, and the zero was 2 degrees - then you would enter 8 degrees into Crosshair. Again, be careful with the direction of rotation!
 
 For all systems, follow the ['Microtome mode' tutorial](https://github.com/automated-ultramicrotomy/crosshair/wiki/Microtome-Mode) for this step.
