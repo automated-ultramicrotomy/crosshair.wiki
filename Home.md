@@ -4,7 +4,7 @@ There is also a step by step video tutorial (demonstrated on the EMBL system, bu
 
 We've made a short step by step guide of how to use the plugin:
 1. [Targeting workflow overview](https://github.com/automated-ultramicrotomy/crosshair/wiki/Targeting-workflow-overview)
-2. [Opening an image](https://github.com/automated-ultramicrotomy/crosshair/wiki/Opening-an-image])
+2. [Opening an image](https://github.com/automated-ultramicrotomy/crosshair/wiki/Opening-an-image)
 3. [Interface basics](https://github.com/automated-ultramicrotomy/crosshair/wiki/Interface-basics)
 4. [Setting up planes](https://github.com/automated-ultramicrotomy/crosshair/wiki/Setting-up-planes)
 5. [Assigning vertices](https://github.com/automated-ultramicrotomy/crosshair/wiki/Assigning-Vertices)
