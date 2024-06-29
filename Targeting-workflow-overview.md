@@ -127,4 +127,4 @@ Once complete, cut the distance specified in the Crosshair solution.
 
 Crosshair uses the standard below to define a positive vs a negative rotation. If you're unsure, you can always manually move the `Knife`, `Tilt` and `Rotation` sliders in the Microtome Controls panel and compare to movements of the 3D model (details in the ['Microtome mode' tutorial](https://github.com/automated-ultramicrotomy/crosshair/wiki/Microtome-Mode))
 
-<img src="https://github.com/automated-ultramicrotomy/crosshair/blob/master/images/rotations-reference.png" width="600">
+<img src="https://github.com/automated-ultramicrotomy/crosshair/blob/master/images/rotations-reference.png" width="900">
