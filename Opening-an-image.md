@@ -7,7 +7,7 @@ To use it, just open an image in imageJ (as you usually would). Then click the c
 
 Make sure your open image has the scale properly set! To set this, go to `Image > Properties` in the imageJ menu & enter the pixel width, height and depth (and their units). This will be the unit used in all calculated distances.
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/image_properties.png" width="300">
+<img src="https://github.com/K-Meech/crosshair/blob/main/images/image_properties.png" width="300">
 
 ## Target Bdv File
 This command allows you to open an image stored in the [bigdataviewer format](https://imagej.net/BigDataViewer). This is ideal for very large datasets (especially those that don't fit in memory). Just click the command under `Plugins > Crosshair > Open > Target Bdv File`, and navigate to a .xml file on your computer.
