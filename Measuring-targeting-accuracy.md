@@ -15,11 +15,11 @@ It usually works best to use the before scan as your moving image, and the after
 
 Click the command under `Plugins > Crosshair > Analysis > Measure Targeting Accuracy`.
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/openMeasureTargetingAccuracy.png" width="500">
+<img src="https://github.com/K-Meech/crosshair/blob/main/images/openMeasureTargetingAccuracy.png" width="500">
 
 You will need to provide the xml for your before targeting X-ray scan (HDF5 or N5 format), the registered after targeting X-ray scan xml (from RegistrationTree), and the settings and solution json files from your Crosshair run. This will open up the usual Crosshair interface, but now show both X-ray scans in the viewer.
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/crosshairAccuracyPanel.png" width="500">
+<img src="https://github.com/K-Meech/crosshair/blob/main/images/crosshairAccuracyPanel.png" width="500">
 
 The user interface now contains rows for three planes: before target (the target plane from the before scan), before block (the block plane from the before scan), and after block (the block plane from the after scan i.e. the plane you actually reached in your targeting run).
 
@@ -29,14 +29,14 @@ Now, you must fit a plane to the after block surface. This can be done in exactl
 
 This can be made easier by hiding the before scan image. If you hover over the right side of the 2D viewer, a blue arrow will appear. Clicking that blue arrow will open a menu where you can toggle the 'before' or 'after' images by clicking the checkboxes in the 'active' column.
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/toggleBdvSources.png" width="800">
+<img src="https://github.com/K-Meech/crosshair/blob/main/images/toggleBdvSources.png" width="800">
 
 ## Placing the before target plane vertex
 
 For the point to plane distance measure, we need to add a point on the before target plane near to the centre of our region of interest. This can be done by clicking the `GO TO` button on the 'before target' row, then right clicking in the viewer and selecting `Toggle Target Vertex Mode`. Now left clicking in the viewer will place a vertex, and clicking an existing vertex will remove it. Make sure you only add one vertex!  
 Then select `Toggle Target Vertex Mode` again, to prevent adding more vertices.
 
-<img src="https://github.com/K-Meech/crosshair/blob/master/images/targetVertexMode.png" width="600">
+<img src="https://github.com/K-Meech/crosshair/blob/main/images/targetVertexMode.png" width="600">
 
 ## Accuracy measures
 
