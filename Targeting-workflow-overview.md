@@ -6,7 +6,7 @@ There is also a video summary of the whole process (demonstrated on the motorise
 
 Diagram of steps colour coded by whether they are using the ultramicrotome, X-ray system, or Crosshair software. All steps are covered in detail in the next section.
 
-<img src="https://github.com/K-Meech/crosshair/blob/main/images/workflowSummary.png" width="600">
+<img src="https://github.com/K-Meech/crosshair/blob/main/images/workflowSummary.png" alt="Flowchart of Crosshair steps, described in order below." width="600">
 
 ## Targeting Steps
 
@@ -127,4 +127,4 @@ Once complete, cut the distance specified in the Crosshair solution.
 
 Crosshair uses the standard below to define a positive vs a negative rotation. If you're unsure, you can always manually move the `Knife`, `Tilt` and `Rotation` sliders in the Microtome Controls panel and compare to movements of the 3D model (details in the ['Microtome mode' tutorial](https://github.com/automated-ultramicrotomy/crosshair/wiki/Microtome-Mode))
 
-<img src="https://github.com/automated-ultramicrotomy/crosshair/blob/main/images/rotations-reference.png" width="900">
+<img src="https://github.com/automated-ultramicrotomy/crosshair/blob/main/images/rotations-reference.png" alt="Left - knife holder shown from above; positive is right and negative is left. Middle - Arc shown from the right side; positive is up and negative is down. Right - sample holder shown from front; positive is clockwise." width="900">

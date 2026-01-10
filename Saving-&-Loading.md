@@ -1,6 +1,6 @@
 Saving and loading is handled by the last panel in the crosshair window:
 
-<img src="https://github.com/K-Meech/crosshair/blob/main/images/saveLoad.png" width="550">
+<img src="https://github.com/K-Meech/crosshair/blob/main/images/saveLoad.png" alt="Save and load panel containing three buttons labelled save settings, load settings and save solution." width="550">
 
 ## Save Settings
 
